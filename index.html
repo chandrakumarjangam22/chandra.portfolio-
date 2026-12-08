@@ -1,0 +1,943 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chandra Kumar Jangam - Digital Marketing Specialist</title>
+
+    <!-- Tailwind -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        heading: ['Playfair Display', 'serif'],
+                        body: ['Poppins', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: '#1E3A8A',
+                        accent: '#0EA5E9',
+                        darkText: '#111827',
+                        lightBg: '#F9FAFB',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body { font-family: 'Poppins', sans-serif; background-color: #F9FAFB; color: #111827; }
+        h1,h2,h3 { font-family: 'Playfair Display', serif; color: #111827; }
+        .gradient-bg { background-color: #F9FAFB; }
+        .card-hover { transition: all 0.3s ease; border-radius: 1rem; }
+        .card-hover:hover { transform: translateY(-5px); box-shadow: 0 20px 25px -5px rgba(0,0,0,0.08); }
+        .nav-link { position: relative; transition: color 0.3s ease; }
+        .nav-link::after { content: ''; position: absolute; width: 0; height: 2px; bottom: -5px; left: 0; background-color: #0EA5E9; transition: width 0.3s ease; }
+        .nav-link:hover::after, .nav-link.active::after { width: 100%; }
+        .fade-in { opacity: 0; transform: translateY(20px); animation: fadeInUp 0.6s ease forwards; }
+        @keyframes fadeInUp { to { opacity: 1; transform: translateY(0); } }
+        .cta-btn {
+            background-color: #1E3A8A;
+            color: white;
+            transition: all 0.3s ease;
+            border-radius: 1rem;
+        }
+        .cta-btn:hover {
+            background-color: #0EA5E9;
+        }
+        .contact-card { background-color: #1E3A8A; color: white; border-radius: 1rem; }
+        .muted { color: #6b7280; }
+    </style>
+</head>
+<body class="bg-lightBg text-darkText">
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full bg-[#1E3A8A] backdrop-blur-sm border-b border-accent z-50 shadow-lg">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex-shrink-0">
+                    <h1 class="text-xl font-bold text-white font-heading">Chandra Kumar</h1>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="#home" class="nav-link active text-white hover:text-accent font-medium">Home</a>
+                        <a href="#about" class="nav-link text-gray-200 hover:text-accent font-medium">About</a>
+                        <a href="#projects" class="nav-link text-gray-200 hover:text-accent font-medium">Projects</a>
+                        <a href="#services" class="nav-link text-gray-200 hover:text-accent font-medium">Services</a>
+                        <a href="#contact" class="nav-link text-gray-200 hover:text-accent font-medium">Contact</a>
+                    </div>
+                </div>
+                <div class="md:hidden">
+                    <button id="mobile-menu-btn" class="text-white hover:text-accent">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="md:hidden hidden bg-[#1E3A8A] border-t border-accent">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="#home" class="block px-3 py-2 text-white font-medium">Home</a>
+                <a href="#about" class="block px-3 py-2 text-white hover:text-accent">About</a>
+                <a href="#projects" class="block px-3 py-2 text-white hover:text-accent">Projects</a>
+                <a href="#services" class="block px-3 py-2 text-white hover:text-accent">Services</a>
+                <a href="#contact" class="block px-3 py-2 text-white hover:text-accent">Contact</a>
+            </div>
+        </div>
+    </nav>
+    <!-- Home Section -->
+    <section id="home" class="min-h-full pt-16 bg-lightBg">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div class="fade-in">
+                    <h1 class="text-4xl md:text-6xl font-bold text-darkText mb-6 font-heading">
+                        Hi, I'm <span class="text-primary">Chandra Kumar Jangam</span>
+                    </h1>
+                    <p class="text-xl text-darkText mb-6 leading-relaxed">
+                        I'm a Freelance <strong>Digital Marketing Specialist</strong> helping businesses grow through strategic advertising, automation, and analytics.
+                    </p>
+                    <p class="text-lg text-darkText mb-8 leading-relaxed">
+                        With over 3 years of experience in SEO, paid ads, and WhatsApp marketing automation, I've helped multiple brands across industries like real estate, education, hospitality, and B2B achieve measurable growth.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 mb-6">
+                        <a href="#projects" class="bg-primary text-white px-8 py-3 rounded-2xl font-medium hover:bg-accent transition-colors text-center">
+                            View My Work
+                        </a>
+                        <a href="https://wa.me/918008200488" target="_blank" class="border-2 border-primary text-primary px-8 py-3 rounded-2xl font-medium hover:border-accent hover:text-accent transition-colors text-center inline-flex items-center gap-2">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M16.72 14.58c-.27-.13-1.63-.8-1.88-.9-.25-.1-.43-.13-.62.13-.18.27-.72.9-.88 1.08-.16.18-.33.2-.6.07-.27-.13-1.15-.42-2.18-1.34-.8-.71-1.34-1.58-1.5-1.85-.16-.27-.02-.42.12-.55.12-.12.27-.33.4-.5.13-.17.18-.3.27-.5.09-.2.04-.38-.02-.53-.07-.13-.62-1.49-.85-2.05-.22-.53-.45-.46-.62-.47h-.53c-.18 0-.47.07-.72.33s-.95.93-.95 2.27.98 2.64 1.12 2.82c.14.18 1.93 2.94 4.67 4.12.65.28 1.16.45 1.56.58.66.21 1.26.18 1.74.11.53-.08 1.63-.67 1.86-1.33.23-.66.23-1.22.16-1.33-.07-.11-.25-.18-.52-.31zM12.04 2C6.54 2 2 6.54 2 12.04c0 1.99.52 3.84 1.5 5.5L2 22l4.63-1.44A9.94 9.94 0 0012.04 22C17.54 22 22 17.46 22 12.04S17.54 2 12.04 2z"/>
+                            </svg>
+                            Free Strategy Session
+                        </a>
+                    </div>
+                    <div class="flex flex-col sm:flex-row gap-4 text-darkText">
+                        <div class="flex items-center gap-2">
+                            <svg class="w-5 h-5 text-primary" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z" />
+                                <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z" />
+                            </svg>
+                            <span>chandra@neeti.biz</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <svg class="w-5 h-5 text-primary" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M12.586 4.586a2 2 0 112.828 2.828l-3 3a2 2 0 01-2.828 0 1 1 0 00-1.414 1.414 4 4 0 005.656 0l3-3a4 4 0 00-5.656-5.656l-1.5 1.5a1 1 0 101.414 1.414l1.5-1.5zm-5 5a2 2 0 012.828 0 1 1 0 101.414-1.414 4 4 0 00-5.656 0l-3 3a4 4 0 105.656 5.656l1.5-1.5a1 1 0 10-1.414-1.414l-1.5 1.5a2 2 0 11-2.828-2.828l3-3z" clip-rule="evenodd" />
+                            </svg>
+                            <span>LinkedIn Profile</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Profile Image -->
+                <div class="fade-in">
+                    <div class="relative">
+                        <div class="w-full h-96 bg-primary rounded-2xl overflow-hidden flex items-center justify-center shadow-lg">
+                            <img src="https://chandra.neeti.biz/profile2.jpg" alt="Chandra Kumar Jangam" class="object-cover w-full h-full rounded-2xl hover:scale-105 transition-transform duration-500" />
+                        </div>
+                        <div class="absolute -bottom-4 -right-4 w-24 h-24 bg-accent rounded-full opacity-20"></div>
+                        <div class="absolute -top-4 -left-4 w-16 h-16 bg-primary rounded-full opacity-30"></div>
+                    </div>
+
+                    <div class="mt-8 text-center">
+                        <blockquote class="text-lg italic text-darkText bg-white p-6 rounded-2xl shadow-sm border-l-4 border-primary">
+                            "Strategy without execution is a dream. Execution without strategy is chaos. I bring both together to create results that matter."
+                        </blockquote>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="min-h-full py-20 bg-lightBg">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4 font-heading">About Me</h2>
+                <p class="text-xl text-darkText font-semibold mb-6">"Where Strategy Meets Creativity."</p>
+            </div>
+            <!-- My Journey Section -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-16">
+                <div>
+                    <div class="relative w-full h-80 rounded-2xl overflow-hidden shadow-xl mb-6 group bg-primary">
+                        <img src="https://chandra.neeti.biz/jck.jpg" alt="Chandra Kumar Jangam" class="w-full h-full object-cover opacity-95 group-hover:opacity-100 transition-opacity duration-500 rounded-2xl">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/30 via-transparent to-transparent rounded-2xl"></div>
+                    </div>
+                    <p class="text-center text-darkText italic">
+                        “Where strategy meets execution — and creativity drives results.”
+                    </p>
+                </div>
+                <div>
+                    <h3 class="text-2xl font-bold text-primary mb-6 font-heading">My Journey</h3>
+                    <p class="text-darkText mb-4 leading-relaxed">
+                        Hello again! I'm Chandra Kumar Jangam, a <strong>Digital Marketing Executive at Neeti Brand Accelerator</strong> and an independent Freelance Digital Marketer passionate about helping businesses grow online.
+                    </p>
+                    <p class="text-darkText mb-4 leading-relaxed">
+                        My career started with a curiosity about how ads, automation, and analytics can influence decisions — and turned into a full-fledged journey of creating measurable impact for diverse brands.
+                    </p>
+                    <p class="text-darkText mb-6 leading-relaxed">
+                        Over time, I've learned that effective marketing is not about flashy designs or viral posts — it's about understanding audience psychology, crafting data-backed campaigns, and optimizing every click to drive meaningful results.
+                    </p>
+                    <blockquote class="text-lg italic text-primary font-medium border-l-4 border-primary pl-4">
+                        "Good marketing creates interest. Great marketing creates trust."
+                    </blockquote>
+                </div>
+            </div>
+
+            <!-- Current Role -->
+            <div class="bg-primary rounded-2xl p-8 mb-16 text-white">
+                <h3 class="text-2xl font-bold mb-6 text-center font-heading">Current Role at Neeti Brand Accelerator</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div>
+                        <p class="mb-6 leading-relaxed">
+                            At Neeti, a leading growth consultancy, I lead digital marketing initiatives for both Neeti and its service brand Avissa.
+                        </p>
+                        <h4 class="font-semibold mb-4">Key responsibilities include:</h4>
+                        <ul class="space-y-2">
+                            <li>• Building and executing SEO & performance strategies</li>
+                            <li>• Managing ad campaigns across Google, Meta, and LinkedIn</li>
+                            <li>• Creating and analyzing monthly performance reports</li>
+                            <li>• Developing WhatsApp automation systems for client engagement</li>
+                            <li>• Aligning campaign goals with client objectives for maximum ROI</li>
+                        </ul>
+                    </div>
+                    <div class="bg-white rounded-2xl p-6 border-l-4 border-accent text-darkText">
+                        <h4 class="font-bold mb-3">Major Achievement:</h4>
+                        <div class="flex items-center gap-2 mb-2">
+                            <span class="text-2xl">📈</span>
+                            <span class="font-semibold">Increased qualified leads by 250%</span>
+                        </div>
+                        <p class="text-sm">
+                            within six months by optimizing ad targeting, landing pages, and lead funnels.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+<!-- Services Section -->
+<section id="services" class="py-20 bg-lightBg">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+    <!-- Section Heading -->
+    <div class="text-center mb-16">
+      <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4 font-heading">What I Offer</h2>
+      <p class="text-lg text-gray-600 max-w-3xl mx-auto">
+        Comprehensive digital marketing solutions that help you attract, convert, and retain customers through data-driven campaigns and powerful design.
+      </p>
+    </div>
+
+    <!-- Services Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+      <!-- Service 1: Performance Marketing -->
+      <div class="bg-white rounded-2xl shadow-md hover:shadow-xl transition-all border border-gray-200">
+        <div class="h-48 bg-lightBg flex items-center justify-center">
+          <img src="https://chandra.neeti.biz/assets/icons/performance-marketing.png" alt="Performance Marketing" class="object-contain h-28 w-auto rounded-2xl shadow-sm transition-transform duration-300 hover:scale-105" />
+        </div>
+        <div class="p-6">
+          <h3 class="text-xl font-semibold text-darkText mb-2">Performance Marketing</h3>
+          <p class="text-gray-600 mb-4">Crafting high-impact campaigns across Google, Meta, and LinkedIn — designed to drive traffic, generate leads, and maximize ROI.</p>
+          <div class="flex flex-wrap gap-2 mb-4">
+            <span class="bg-lightBg text-darkText px-3 py-1 rounded-full text-sm border border-gray-300">Google Ads</span>
+            <span class="bg-lightBg text-darkText px-3 py-1 rounded-full text-sm border border-gray-300">Meta Ads</span>
+            <span class="bg-lightBg text-darkText px-3 py-1 rounded-full text-sm border border-gray-300">LinkedIn</span>
+          </div>
+          <div class="flex gap-3">
+            <a href="https://wa.me/918008200488" target="_blank" class="text-primary font-semibold hover:text-accent">Get Started</a>
+            <a href="#contact" class="text-gray-600 font-medium hover:text-primary">Learn More</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Service 2: SEO & Website Optimization -->
+      <div class="bg-white rounded-2xl shadow-md hover:shadow-xl transition-all border border-gray-200">
+        <div class="h-48 bg-lightBg flex items-center justify-center">
+          <img src="https://chandra.neeti.biz/assets/icons/seo-optimization.png" alt="SEO & Website Optimization" class="object-contain h-28 w-auto rounded-2xl shadow-sm transition-transform duration-300 hover:scale-105" />
+        </div>
+        <div class="p-6">
+          <h3 class="text-xl font-semibold text-darkText mb-2">SEO & Website Optimization</h3>
+          <p class="text-gray-600 mb-4">From keyword strategy to technical SEO, I ensure your website ranks better, loads faster, and converts effectively.</p>
+          <div class="flex flex-wrap gap-2 mb-4">
+            <span class="bg-lightBg text-darkText px-3 py-1 rounded-full text-sm border border-gray-300">Technical SEO</span>
+            <span class="bg-lightBg text-darkText px-3 py-1 rounded-full text-sm border border-gray-300">Keywords</span>
+            <span class="bg-lightBg text-darkText px-3 py-1 rounded-full text-sm border border-gray-300">Analytics</span>
+          </div>
+          <div class="flex gap-3">
+            <a href="https://wa.me/918008200488" target="_blank" class="text-primary font-semibold hover:text-accent">Get Started</a>
+            <a href="#contact" class="text-gray-600 font-medium hover:text-primary">Learn More</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Service 3: WhatsApp Marketing & Automation -->
+      <div class="bg-white rounded-2xl shadow-md hover:shadow-xl transition-all border border-gray-200">
+        <div class="h-48 bg-lightBg flex items-center justify-center">
+          <img src="https://chandra.neeti.biz/assets/icons/whatsapp-marketing.png" alt="WhatsApp Marketing & Automation" class="object-contain h-28 w-auto rounded-2xl shadow-sm transition-transform duration-300 hover:scale-105" />
+        </div>
+        <div class="p-6">
+          <h3 class="text-xl font-semibold text-darkText mb-2">WhatsApp Marketing & Automation</h3>
+          <p class="text-gray-600 mb-4">Setting up smart chatbot workflows and broadcast systems that convert conversations into customers.</p>
+          <div class="flex flex-wrap gap-2 mb-4">
+            <span class="bg-lightBg text-darkText px-3 py-1 rounded-full text-sm border border-gray-300">Chatbots</span>
+            <span class="bg-lightBg text-darkText px-3 py-1 rounded-full text-sm border border-gray-300">Automation</span>
+            <span class="bg-lightBg text-darkText px-3 py-1 rounded-full text-sm border border-gray-300">Broadcasts</span>
+          </div>
+          <div class="flex gap-3">
+            <a href="https://wa.me/918008200488" target="_blank" class="text-primary font-semibold hover:text-accent">Get Started</a>
+            <a href="#contact" class="text-gray-600 font-medium hover:text-primary">Learn More</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Service 4: Lead Generation Campaigns -->
+      <div class="bg-white rounded-2xl shadow-md hover:shadow-xl transition-all border border-gray-200">
+        <div class="h-48 bg-lightBg flex items-center justify-center">
+          <img src="https://chandra.neeti.biz/assets/icons/lead-generation.png" alt="Lead Generation Campaigns" class="object-contain h-28 w-auto rounded-2xl shadow-sm transition-transform duration-300 hover:scale-105" />
+        </div>
+        <div class="p-6">
+          <h3 class="text-xl font-semibold text-darkText mb-2">Lead Generation Campaigns</h3>
+          <p class="text-gray-600 mb-4">Developing multi-platform lead funnels that deliver verified, high-intent leads for your business.</p>
+          <div class="flex flex-wrap gap-2 mb-4">
+            <span class="bg-lightBg text-darkText px-3 py-1 rounded-full text-sm border border-gray-300">Lead Funnels</span>
+            <span class="bg-lightBg text-darkText px-3 py-1 rounded-full text-sm border border-gray-300">Conversion</span>
+            <span class="bg-lightBg text-darkText px-3 py-1 rounded-full text-sm border border-gray-300">Targeting</span>
+          </div>
+          <div class="flex gap-3">
+            <a href="https://wa.me/918008200488" target="_blank" class="text-primary font-semibold hover:text-accent">Get Started</a>
+            <a href="#contact" class="text-gray-600 font-medium hover:text-primary">Learn More</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Service 5: Social Media Growth -->
+      <div class="bg-white rounded-2xl shadow-md hover:shadow-xl transition-all border border-gray-200">
+        <div class="h-48 bg-lightBg flex items-center justify-center">
+          <img src="https://chandra.neeti.biz/assets/icons/social-growth.png" alt="Social Media Growth" class="object-contain h-28 w-auto rounded-2xl shadow-sm transition-transform duration-300 hover:scale-105" />
+        </div>
+        <div class="p-6">
+          <h3 class="text-xl font-semibold text-darkText mb-2">Social Media Growth</h3>
+          <p class="text-gray-600 mb-4">Building authentic engagement through creative storytelling and consistent branding across all platforms.</p>
+          <div class="flex flex-wrap gap-2 mb-4">
+            <span class="bg-lightBg text-darkText px-3 py-1 rounded-full text-sm border border-gray-300">Content Strategy</span>
+            <span class="bg-lightBg text-darkText px-3 py-1 rounded-full text-sm border border-gray-300">Engagement</span>
+            <span class="bg-lightBg text-darkText px-3 py-1 rounded-full text-sm border border-gray-300">Branding</span>
+          </div>
+          <div class="flex gap-3">
+            <a href="https://wa.me/918008200488" target="_blank" class="text-primary font-semibold hover:text-accent">Get Started</a>
+            <a href="#contact" class="text-gray-600 font-medium hover:text-primary">Learn More</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Service 6: Website & Landing Page Development -->
+      <div class="bg-white rounded-2xl shadow-md hover:shadow-xl transition-all border border-gray-200">
+        <div class="h-48 bg-lightBg flex items-center justify-center">
+          <img src="https://chandra.neeti.biz/assets/icons/web-development.png" alt="Website & Landing Page Development" class="object-contain h-28 w-auto rounded-2xl shadow-sm transition-transform duration-300 hover:scale-105" />
+        </div>
+        <div class="p-6">
+          <h3 class="text-xl font-semibold text-darkText mb-2">Website & Landing Page Development</h3>
+          <p class="text-gray-600 mb-4">Designing fast, responsive, and conversion-driven websites and landing pages that strengthen your brand and drive results.</p>
+          <div class="flex flex-wrap gap-2 mb-4">
+            <span class="bg-lightBg text-darkText px-3 py-1 rounded-full text-sm border border-gray-300">Responsive Design</span>
+            <span class="bg-lightBg text-darkText px-3 py-1 rounded-full text-sm border border-gray-300">UI/UX</span>
+            <span class="bg-lightBg text-darkText px-3 py-1 rounded-full text-sm border border-gray-300">SEO Ready</span>
+          </div>
+          <div class="flex gap-3">
+            <a href="https://wa.me/918008200488" target="_blank" class="text-primary font-semibold hover:text-accent">Get Started</a>
+            <a href="#contact" class="text-gray-600 font-medium hover:text-primary">Learn More</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Clients & Projects Section -->
+<section id="projects" class="py-20 bg-lightBg">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+    <!-- Section Header -->
+    <div class="text-center mb-16">
+      <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4 font-heading">Clients & Case Studies</h2>
+      <p class="text-lg text-darkText max-w-3xl mx-auto">
+        Each project I take on is a partnership — built on measurable goals, creative execution, and transparent results. 
+        Here are a few of my recent success stories across industries.
+      </p>
+    </div>
+
+    <!-- Case Studies Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+      
+      <!-- Avissa Chatbots -->
+      <div class="bg-white rounded-2xl shadow-lg hover:shadow-2xl transition-all border border-gray-200 overflow-hidden">
+        <div class="h-48 bg-lightBg flex items-center justify-center">
+          <img src="https://chandra.neeti.biz/avissa.png" alt="Avissa Chatbots" class="object-contain h-16" />
+        </div>
+        <div class="p-6">
+          <h3 class="text-xl font-semibold text-darkText mb-2">Avissa Chatbots</h3>
+          <p class="text-sm text-gray-600 mb-3"><strong>Goal:</strong> B2B lead generation via WhatsApp automation</p>
+          <p class="text-sm text-gray-600 mb-3"><strong>Platforms:</strong> Google & LinkedIn</p>
+          <ul class="text-sm text-darkText space-y-1 mb-4">
+            <li>• +200% qualified leads</li>
+            <li>• –35% cost per lead</li>
+            <li>• Improved conversions via chatbot flows</li>
+          </ul>
+          <blockquote class="italic text-sm text-primary border-l-4 border-primary pl-3">"Automation that drives real human connection."</blockquote>
+        </div>
+      </div>
+
+      <!-- Advertence.in -->
+      <div class="bg-white rounded-2xl shadow-lg hover:shadow-2xl transition-all border border-gray-200 overflow-hidden">
+        <div class="h-48 bg-lightBg flex items-center justify-center">
+          <img src="https://chandra.neeti.biz/adv.png" alt="Advertence.in" class="object-contain h-14" />
+        </div>
+        <div class="p-6">
+          <h3 class="text-xl font-semibold text-darkText mb-2">Advertence.in</h3>
+          <p class="text-sm text-gray-600 mb-3"><strong>Goal:</strong> Lead generation for corporate training services</p>
+          <p class="text-sm text-gray-600 mb-3"><strong>Platforms:</strong> Meta & LinkedIn</p>
+          <ul class="text-sm text-darkText space-y-1 mb-4">
+            <li>• 100+ verified leads in 30 days</li>
+            <li>• 45% improved ad efficiency</li>
+            <li>• Higher engagement among HR audiences</li>
+          </ul>
+          <blockquote class="italic text-sm text-primary border-l-4 border-primary pl-3">"Precision targeting that brought HR decision-makers closer."</blockquote>
+        </div>
+      </div>
+
+      <!-- The Nest Luxury Resorts -->
+      <div class="bg-white rounded-2xl shadow-lg hover:shadow-2xl transition-all border border-gray-200 overflow-hidden">
+        <div class="h-48 bg-lightBg flex items-center justify-center">
+          <img src="https://chandra.neeti.biz/nest.png" alt="The Nest Luxury Resorts" class="object-contain h-16" />
+        </div>
+        <div class="p-6">
+          <h3 class="text-xl font-semibold text-darkText mb-2">The Nest Luxury Resorts</h3>
+          <p class="text-sm text-gray-600 mb-3"><strong>Goal:</strong> Boost resort bookings & brand awareness</p>
+          <p class="text-sm text-gray-600 mb-3"><strong>Platforms:</strong> Google Ads + Meta</p>
+          <ul class="text-sm text-darkText space-y-1 mb-4">
+            <li>• 3x website traffic growth</li>
+            <li>• 150+ verified leads</li>
+            <li>• 12% conversion rate within 45 days</li>
+          </ul>
+          <blockquote class="italic text-sm text-primary border-l-4 border-primary pl-3">"Luxury meets visibility — crafted digital experience."</blockquote>
+        </div>
+      </div>
+
+      <!-- Ashwineek Makeup Academy -->
+      <div class="bg-white rounded-2xl shadow-lg hover:shadow-2xl transition-all border border-gray-200 overflow-hidden">
+       <div class="h-48 bg-lightBg flex items-center justify-center">
+  <img src="https://chandra.neeti.biz/ash.jpeg" 
+       alt="Ashwineek Makeup Academy" 
+       class="object-contain h-32 w-auto rounded-2xl shadow-md transition-transform duration-300 hover:scale-105" />
+</div>
+
+
+        <div class="p-6">
+          <h3 class="text-xl font-semibold text-darkText mb-2">Ashwineek Makeup Academy & Studio</h3>
+          <p class="text-sm text-gray-600 mb-3"><strong>Goal:</strong> Drive enrollments & bridal booking leads</p>
+          <p class="text-sm text-gray-600 mb-3"><strong>Platforms:</strong> Meta & Instagram</p>
+          <ul class="text-sm text-darkText space-y-1 mb-4">
+            <li>• 70% increase in student sign-ups</li>
+            <li>• 40% drop in cost per lead</li>
+            <li>• Higher social media engagement</li>
+          </ul>
+          <blockquote class="italic text-sm text-primary border-l-4 border-primary pl-3">"Creative storytelling that converts curiosity into action."</blockquote>
+        </div>
+      </div>
+
+      <!-- Zone Scrips -->
+      <div class="bg-white rounded-2xl shadow-lg hover:shadow-2xl transition-all border border-gray-200 overflow-hidden">
+        <div class="h-48 bg-lightBg flex items-center justify-center">
+          <img src="https://chandra.neeti.biz/zone.png" alt="Zone Scrips" class="object-contain h-14" />
+        </div>
+        <div class="p-6">
+          <h3 class="text-xl font-semibold text-darkText mb-2">Zone Scrips</h3>
+          <p class="text-sm text-gray-600 mb-3"><strong>Goal:</strong> Generate B2B leads for tech consulting</p>
+          <p class="text-sm text-gray-600 mb-3"><strong>Platforms:</strong> LinkedIn & Google Ads</p>
+          <ul class="text-sm text-darkText space-y-1 mb-4">
+            <li>• 120+ quality leads</li>
+            <li>• 2.5x website traffic growth</li>
+            <li>• Improved brand credibility</li>
+          </ul>
+          <blockquote class="italic text-sm text-primary border-l-4 border-primary pl-3">"Data-backed B2B campaigns with trust at their core."</blockquote>
+        </div>
+      </div>
+
+      <!-- Winsaa Encyclopedia -->
+      <div class="bg-white rounded-2xl shadow-lg hover:shadow-2xl transition-all border border-gray-200 overflow-hidden">
+        <div class="h-48 bg-lightBg flex items-center justify-center">
+          <img src="https://chandra.neeti.biz/winsaa.png" alt="Winsaa Encyclopedia" class="object-contain h-14" />
+        </div>
+        <div class="p-6">
+          <h3 class="text-xl font-semibold text-darkText mb-2">Winsaa Encyclopedia</h3>
+          <p class="text-sm text-gray-600 mb-3"><strong>Goal:</strong> Build online authority through structured profiles</p>
+          <p class="text-sm text-gray-600 mb-3"><strong>Platforms:</strong> MediaWiki + SEO</p>
+          <ul class="text-sm text-darkText space-y-1 mb-4">
+            <li>• Enhanced Google visibility</li>
+            <li>• Verified brand presence</li>
+            <li>• Strengthened digital credibility</li>
+          </ul>
+          <blockquote class="italic text-sm text-primary border-l-4 border-primary pl-3">"Positioned brands as authoritative voices online."</blockquote>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- CTA -->
+    <div class="text-center mt-16">
+      <h3 class="text-2xl font-semibold text-darkText mb-4">Let’s Create Your Next Success Story</h3>
+      <p class="text-gray-600 max-w-2xl mx-auto mb-8">
+        Whether it’s lead generation, brand awareness, or performance scaling — I help you build campaigns that make data work for your growth.
+      </p>
+      <a href="https://wa.me/918008200488" target="_blank" 
+         class="inline-flex items-center gap-3 px-8 py-4 rounded-2xl bg-primary text-white font-semibold hover:bg-accent transition-all text-lg shadow-md">
+        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+          <path d="M16.72 14.58c-.27-.13-1.63-.8-1.88-.9-.25-.1-.43-.13-.62.13-.18.27-.72.9-.88 1.08-.16.18-.33.2-.6.07-.27-.13-1.15-.42-2.18-1.34-.8-.71-1.34-1.58-1.5-1.85-.16-.27-.02-.42.12-.55.12-.12.27-.33.4-.5.13-.17.18-.3.27-.5.09-.2.04-.38-.02-.53-.07-.13-.62-1.49-.85-2.05-.22-.53-.45-.46-.62-.47h-.53c-.18 0-.47.07-.72.33s-.95.93-.95 2.27.98 2.64 1.12 2.82c.14.18 1.93 2.94 4.67 4.12.65.28 1.16.45 1.56.58.66.21 1.26.18 1.74.11.53-.08 1.63-.67 1.86-1.33.23-.66.23-1.22.16-1.33-.07-.11-.25-.18-.52-.31zM12.04 2C6.54 2 2 6.54 2 12.04c0 1.99.52 3.84 1.5 5.5L2 22l4.63-1.44A9.94 9.94 0 0012.04 22C17.54 22 22 17.46 22 12.04S17.54 2 12.04 2z"/>
+        </svg>
+        Chat With Me on WhatsApp
+      </a>
+    </div>
+  </div>
+</section>
+
+
+           
+<!-- Freelancer Version Section -->
+<section id="freelancer" class="py-20 bg-lightBg">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-12">
+      <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4 font-heading">Freelancer Version</h2>
+      <p class="text-lg text-darkText max-w-3xl mx-auto">
+        Agency-level strategy with freelancer speed and flexibility. Ideal for startups, SMBs, and founders who want focused, measurable growth without the overhead.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-start">
+      <!-- Overview Card -->
+      <div class="bg-white rounded-2xl p-6 shadow-md border border-gray-200">
+        <h3 class="text-xl font-semibold text-primary mb-3">What you get</h3>
+        <ul class="space-y-3 text-darkText text-sm">
+          <li>• Dedicated strategist (me) focused on your business goals</li>
+          <li>• Performance-driven ad campaigns (Google / Meta / LinkedIn)</li>
+          <li>• WhatsApp automation & chatbot integration for lead nurturing</li>
+          <li>• SEO improvements & conversion-focused landing pages</li>
+          <li>• Monthly reporting, weekly check-ins, and continuous optimisation</li>
+        </ul>
+
+        <div class="mt-6">
+          <h4 class="text-sm font-medium text-darkText">Ideal for</h4>
+          <p class="text-sm text-gray-600 mt-1">Startups, niche B2B services, boutique hospitality, local businesses</p>
+        </div>
+      </div>
+
+      <!-- Deliverables & Timeline -->
+      <div class="bg-white rounded-2xl p-6 shadow-md border border-gray-200">
+        <h3 class="text-xl font-semibold text-primary mb-3">Deliverables & Timeline</h3>
+
+        <div class="space-y-4 text-darkText text-sm">
+          <div>
+            <strong class="text-primary">Week 1 — Audit & Strategy</strong>
+            <p class="text-gray-600 mt-1">Full account & website audit, KPIs, campaign plan, and creative brief.</p>
+          </div>
+
+          <div>
+            <strong class="text-primary">Week 2–4 — Setup & Launch</strong>
+            <p class="text-gray-600 mt-1">Ad assets, landing pages, tracking (GA4/UTM), and WhatsApp automation deployed.</p>
+          </div>
+
+          <div>
+            <strong class="text-primary">Month 2+ — Scale & Optimize</strong>
+            <p class="text-gray-600 mt-1">Ongoing optimization, A/B testing, and monthly performance reporting.</p>
+          </div>
+        </div>
+
+        <div class="mt-6 text-sm text-gray-600">
+          <p><strong>Note:</strong> Timelines adjust based on scope and approvals.</p>
+        </div>
+      </div>
+
+      <!-- Pricing / CTA -->
+      <div class="bg-white rounded-2xl p-6 shadow-md border border-gray-200 flex flex-col justify-between">
+        <div>
+          <h3 class="text-xl font-semibold text-primary mb-3">Freelancer Plan</h3>
+          <p class="text-darkText text-lg font-bold mb-4">₹35,000 / month <span class="text-sm text-gray-500">*starting</span></p>
+
+          <ul class="text-darkText text-sm space-y-2 mb-6">
+            <li>• Dedicated campaign manager</li>
+            <li>• Up to 2 ad platforms</li>
+            <li>• WhatsApp automation setup</li>
+            <li>• Weekly optimisations & monthly report</li>
+          </ul>
+
+          <div class="bg-lightBg p-4 rounded-lg border border-gray-100">
+            <p class="text-sm text-gray-600">Need a custom scope? I build bespoke packages based on goals and ad-spend.</p>
+          </div>
+        </div>
+
+        <div class="mt-6">
+          <a href="https://wa.me/918008200488" target="_blank" class="inline-flex items-center justify-center w-full gap-3 px-5 py-3 rounded-2xl bg-primary text-white font-semibold hover:bg-accent transition-colors">
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M16.72 14.58c-.27-.13-1.63-.8-1.88-.9-.25-.1-.43-.13-.62.13-.18.27-.72.9-.88 1.08-.16.18-.33.2-.6.07-.27-.13-1.15-.42-2.18-1.34-.8-.71-1.34-1.58-1.5-1.85-.16-.27-.02-.42.12-.55.12-.12.27-.33.4-.5.13-.17.18-.3.27-.5.09-.2.04-.38-.02-.53-.07-.13-.62-1.49-.85-2.05-.22-.53-.45-.46-.62-.47h-.53c-.18 0-.47.07-.72.33s-.95.93-.95 2.27.98 2.64 1.12 2.82c.14.18 1.93 2.94 4.67 4.12.65.28 1.16.45 1.56.58.66.21 1.26.18 1.74.11.53-.08 1.63-.67 1.86-1.33.23-.66.23-1.22.16-1.33-.07-.11-.25-.18-.52-.31zM12.04 2C6.54 2 2 6.54 2 12.04c0 1.99.52 3.84 1.5 5.5L2 22l4.63-1.44A9.94 9.94 0 0012.04 22C17.54 22 22 17.46 22 12.04S17.54 2 12.04 2z"/>
+            </svg>
+            Start a Quick Chat
+          </a>
+
+          <p class="text-center text-sm text-gray-500 mt-3">or message <strong class="text-darkText">+91 8008200488</strong></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Benefits row -->
+    <div class="mt-12 grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="bg-white rounded-2xl p-6 shadow-sm border border-gray-200 text-center">
+        <h4 class="font-semibold text-primary mb-2">No Bureaucracy</h4>
+        <p class="text-sm text-gray-600">Direct access to decision-making and fast turnarounds.</p>
+      </div>
+      <div class="bg-white rounded-2xl p-6 shadow-sm border border-gray-200 text-center">
+        <h4 class="font-semibold text-primary mb-2">Cost-Effective</h4>
+        <p class="text-sm text-gray-600">Lower overheads, predictable monthly investment, and better ROI.</p>
+      </div>
+      <div class="bg-white rounded-2xl p-6 shadow-sm border border-gray-200 text-center">
+        <h4 class="font-semibold text-primary mb-2">Personal Ownership</h4>
+        <p class="text-sm text-gray-600">I work as your marketing partner — hands-on and accountable.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+           <!-- Tools Section -->
+<div class="bg-white rounded-2xl p-8 shadow-md border border-gray-200">
+  <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+    <!-- Left Column: Tools -->
+    <div>
+      <h3 class="text-xl font-bold text-primary mb-4">Tools I Use</h3>
+      <div class="flex flex-wrap gap-2">
+        <!-- Advertising Platforms -->
+        <span class="bg-lightBg text-darkText px-3 py-1 rounded-full text-sm border border-gray-300">Google Ads</span>
+        <span class="bg-lightBg text-darkText px-3 py-1 rounded-full text-sm border border-gray-300">LinkedIn Ads</span>
+        <span class="bg-lightBg text-darkText px-3 py-1 rounded-full text-sm border border-gray-300">Meta Ads Manager</span>
+        <span class="bg-lightBg text-darkText px-3 py-1 rounded-full text-sm border border-gray-300">YouTube Ads</span>
+
+        <!-- Analytics -->
+        <span class="bg-lightBg text-darkText px-3 py-1 rounded-full text-sm border border-gray-300">Google Analytics 4 (GA4)</span>
+        <span class="bg-lightBg text-darkText px-3 py-1 rounded-full text-sm border border-gray-300">Google Tag Manager</span>
+        <span class="bg-lightBg text-darkText px-3 py-1 rounded-full text-sm border border-gray-300">Microsoft Clarity</span>
+
+        <!-- SEO & Content Tools -->
+        <span class="bg-lightBg text-darkText px-3 py-1 rounded-full text-sm border border-gray-300">Ahrefs</span>
+        <span class="bg-lightBg text-darkText px-3 py-1 rounded-full text-sm border border-gray-300">SEMrush</span>
+        <span class="bg-lightBg text-darkText px-3 py-1 rounded-full text-sm border border-gray-300">Moz</span>
+        <span class="bg-lightBg text-darkText px-3 py-1 rounded-full text-sm border border-gray-300">Google Search Console</span>
+        <span class="bg-lightBg text-darkText px-3 py-1 rounded-full text-sm border border-gray-300">SurferSEO</span>
+        <span class="bg-lightBg text-darkText px-3 py-1 rounded-full text-sm border border-gray-300">Grammarly</span>
+
+        <!-- Automation & CRM -->
+        <span class="bg-lightBg text-darkText px-3 py-1 rounded-full text-sm border border-gray-300">Zoho CRM</span>
+        <span class="bg-lightBg text-darkText px-3 py-1 rounded-full text-sm border border-gray-300">Zapier</span>
+        <span class="bg-lightBg text-darkText px-3 py-1 rounded-full text-sm border border-gray-300">WATI WhatsApp API</span>
+
+        <!-- Design & Creative -->
+        <span class="bg-lightBg text-darkText px-3 py-1 rounded-full text-sm border border-gray-300">Canva</span>
+        <span class="bg-lightBg text-darkText px-3 py-1 rounded-full text-sm border border-gray-300">Adobe Photoshop</span>
+        <span class="bg-lightBg text-darkText px-3 py-1 rounded-full text-sm border border-gray-300">CapCut</span>
+
+        <!-- Communication & Management -->
+        <span class="bg-lightBg text-darkText px-3 py-1 rounded-full text-sm border border-gray-300">Google Workspace</span>
+      </div>
+    </div>
+
+    <!-- Right Column: Personal Note -->
+    <div>
+      <h3 class="text-xl font-bold text-primary mb-4">Personal Note</h3>
+      <p class="text-darkText mb-4 leading-relaxed">
+        I believe marketing technology should simplify, not complicate, strategy. 
+        These are the tools I use daily to plan, execute, track, and automate digital growth for my clients — 
+        blending creativity with data and speed with precision.
+      </p>
+      <blockquote class="text-lg italic text-primary font-medium border-l-4 border-primary pl-4">
+        "Every campaign teaches something new — and that's what keeps me passionate about what I do."
+      </blockquote>
+    </div>
+  </div>
+</div>
+
+        </div>
+    </section>
+<!-- Why Me Section -->
+<section id="why-me" class="py-20 bg-lightBg">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+    <!-- Heading -->
+    <div class="text-center mb-16">
+      <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4 font-heading">Why Choose Me?</h2>
+      <p class="text-lg text-darkText max-w-3xl mx-auto">
+        Because you deserve more than generic marketing — you deserve focused strategy, personal accountability, and measurable impact.
+      </p>
+    </div>
+
+    <!-- Personal Strengths -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-20">
+      <div class="bg-white rounded-2xl shadow-md border border-gray-200 p-8 hover:shadow-lg transition-all">
+        <h3 class="text-2xl font-semibold text-primary mb-4">What Sets Me Apart</h3>
+        <ul class="space-y-3 text-darkText">
+          <li>✅ <strong>Hands-on strategist</strong> — I personally manage every campaign, ensuring precision and creativity.</li>
+          <li>✅ <strong>Data + Creativity</strong> — I balance analytics with storytelling for campaigns that convert and connect.</li>
+          <li>✅ <strong>Industry Experience</strong> — Worked with brands across Real Estate, B2B SaaS, Hospitality, and Education.</li>
+          <li>✅ <strong>Performance Focused</strong> — I don’t just deliver clicks or traffic — I deliver conversions and ROI.</li>
+          <li>✅ <strong>Always Up-to-Date</strong> — I stay ahead of trends in AI tools, automation, and growth systems.</li>
+        </ul>
+
+        <blockquote class="mt-6 text-primary italic font-medium border-l-4 border-primary pl-4">
+          "Marketing should feel personal, not corporate — and that’s what I bring to every project."
+        </blockquote>
+      </div>
+
+      <!-- Visual / Quote Card -->
+      <div class="relative bg-primary rounded-2xl text-white p-10 flex flex-col justify-center shadow-md overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-br from-primary to-accent opacity-90 rounded-2xl"></div>
+        <div class="relative z-10">
+          <h3 class="text-2xl font-bold mb-4 font-heading">My Approach</h3>
+          <p class="text-base leading-relaxed mb-6">
+            Every brand is unique — I take time to understand your vision, goals, and audience before crafting 
+            a roadmap that connects strategy with execution. My focus is long-term growth, not just quick results.
+          </p>
+          <p class="italic font-medium">“Strategy is my blueprint. Creativity is my engine. Data is my compass.”</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Freelancer vs Agency Comparison -->
+    <div class="text-center mb-12">
+      <h3 class="text-3xl font-bold text-primary mb-4 font-heading">Freelancer vs. Agency</h3>
+      <p class="text-lg text-darkText max-w-3xl mx-auto">
+        Here’s why hiring a freelancer like me can be the smarter choice for growing businesses.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+      <!-- Freelancer Column -->
+      <div class="bg-white rounded-2xl p-8 border border-gray-200 shadow-sm hover:shadow-lg transition-all">
+        <h4 class="text-2xl font-semibold text-primary mb-4">🚀 Freelancer Advantage</h4>
+        <ul class="space-y-3 text-darkText text-base">
+          <li>✅ Direct access — no layers, no delays, just you and me.</li>
+          <li>✅ Flexible and agile — adapt campaigns quickly to trends and data.</li>
+          <li>✅ Lower overhead — no unnecessary team costs or agency markup.</li>
+          <li>✅ Personal accountability — every ad, strategy, and report is handled by me.</li>
+          <li>✅ Tailored solutions — every project is designed around your specific goals.</li>
+        </ul>
+        <blockquote class="mt-6 text-primary italic font-medium border-l-4 border-primary pl-4">
+          "When you hire me, you’re not another client — you’re a partner."
+        </blockquote>
+      </div>
+
+      <!-- Agency Column -->
+      <div class="bg-[#1E3A8A] rounded-2xl p-8 text-white shadow-sm hover:shadow-lg transition-all">
+        <h4 class="text-2xl font-semibold mb-4">🏢 Agency Reality</h4>
+        <ul class="space-y-3 text-white/90 text-base">
+          <li>❌ Multiple layers of communication — slower response times.</li>
+          <li>❌ Expensive retainers — you pay for overhead and teams you don’t use.</li>
+          <li>❌ Generic strategies — one-size-fits-all approach for all clients.</li>
+          <li>❌ Limited flexibility — slower approval cycles and updates.</li>
+          <li>❌ You become “an account” — not a growth partner.</li>
+        </ul>
+        <blockquote class="mt-6 italic font-medium border-l-4 border-accent pl-4">
+          "I’ve seen the gaps in agency models — and built my freelance system to fill them."
+        </blockquote>
+      </div>
+    </div>
+
+    <!-- CTA -->
+    <div class="text-center mt-16">
+      <h4 class="text-2xl font-semibold text-darkText mb-4">Ready to see the difference?</h4>
+      <p class="text-gray-600 mb-8 max-w-2xl mx-auto">
+        Let’s build a marketing engine that works as hard as you do — efficient, data-driven, and made for growth.
+      </p>
+      <a href="https://wa.me/918008200488" target="_blank"
+        class="inline-flex items-center gap-3 px-8 py-4 rounded-2xl bg-primary text-white font-semibold hover:bg-accent transition-all text-lg shadow-md">
+        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+          <path d="M16.72 14.58c-.27-.13-1.63-.8-1.88-.9-.25-.1-.43-.13-.62.13-.18.27-.72.9-.88 1.08-.16.18-.33.2-.6.07-.27-.13-1.15-.42-2.18-1.34-.8-.71-1.34-1.58-1.5-1.85-.16-.27-.02-.42.12-.55.12-.12.27-.33.4-.5.13-.17.18-.3.27-.5.09-.2.04-.38-.02-.53-.07-.13-.62-1.49-.85-2.05-.22-.53-.45-.46-.62-.47h-.53c-.18 0-.47.07-.72.33s-.95.93-.95 2.27.98 2.64 1.12 2.82c.14.18 1.93 2.94 4.67 4.12.65.28 1.16.45 1.56.58.66.21 1.26.18 1.74.11.53-.08 1.63-.67 1.86-1.33.23-.66.23-1.22.16-1.33-.07-.11-.25-.18-.52-.31zM12.04 2C6.54 2 2 6.54 2 12.04c0 1.99.52 3.84 1.5 5.5L2 22l4.63-1.44A9.94 9.94 0 0012.04 22C17.54 22 22 17.46 22 12.04S17.54 2 12.04 2z"/>
+        </svg>
+        Chat with Me on WhatsApp
+      </a>
+    </div>
+  </div>
+</section>
+
+   <!-- Client Reviews Section -->
+<section id="reviews" class="py-20 bg-lightBg">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+    <!-- Heading -->
+    <div class="text-center mb-16">
+      <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4 font-heading">What My Clients Say</h2>
+      <p class="text-xl text-darkText font-semibold mb-6">
+        "Real feedback from the brands and people I’ve worked with."
+      </p>
+      <p class="text-lg text-gray-600 max-w-3xl mx-auto">
+        Every campaign I handle is built on collaboration, transparency, and results. Here’s what some of my clients had to say
+        about their experience working with me.
+      </p>
+    </div>
+
+    <!-- Reviews Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+      
+      <!-- Review 1: Avissa -->
+      <div class="bg-white rounded-2xl shadow-lg p-8 border border-gray-200 hover:shadow-xl transition-all">
+        <div class="flex items-center mb-4">
+          <img src="https://cdn-icons-png.flaticon.com/512/847/847969.png" alt="Client 1" class="w-12 h-12 rounded-full mr-4">
+          <div>
+            <h4 class="font-semibold text-darkText">Prasad Khanna</h4>
+            <p class="text-sm text-gray-500">Founder – Avissa Chatbots</p>
+          </div>
+        </div>
+        <div class="flex mb-3 text-yellow-400 text-lg">⭐⭐⭐⭐⭐</div>
+        <p class="text-gray-600 leading-relaxed mb-3">
+          “Chandra’s strategies transformed our B2B outreach. The WhatsApp automation and ad funnels he built helped us
+          reduce our cost per lead by 35% and scale faster with better-qualified clients.”
+        </p>
+        <p class="text-sm italic text-gray-500">— Project: Avissa Chatbots Lead Campaign</p>
+      </div>
+
+      <!-- Review 2: Advertence -->
+      <div class="bg-white rounded-2xl shadow-lg p-8 border border-gray-200 hover:shadow-xl transition-all">
+        <div class="flex items-center mb-4">
+          <img src="https://cdn-icons-png.flaticon.com/512/847/847969.png" alt="Client 2" class="w-12 h-12 rounded-full mr-4">
+          <div>
+            <h4 class="font-semibold text-darkText">Sneha Rao</h4>
+            <p class="text-sm text-gray-500">Marketing Head – Advertence.in</p>
+          </div>
+        </div>
+        <div class="flex mb-3 text-yellow-400 text-lg">⭐⭐⭐⭐⭐</div>
+        <p class="text-gray-600 leading-relaxed mb-3">
+          “A true marketing partner! From campaign setup to analytics, everything was well thought-out. 
+          We got over 100 qualified leads in just 30 days thanks to Chandra’s strategic planning and precise targeting.”
+        </p>
+        <p class="text-sm italic text-gray-500">— Project: Corporate Training Campaigns</p>
+      </div>
+
+      <!-- Review 3: Ashwineek Makeup Academy -->
+      <div class="bg-white rounded-2xl shadow-lg p-8 border border-gray-200 hover:shadow-xl transition-all">
+        <div class="flex items-center mb-4">
+          <img src="https://cdn-icons-png.flaticon.com/512/847/847969.png" alt="Client 3" class="w-12 h-12 rounded-full mr-4">
+          <div>
+            <h4 class="font-semibold text-darkText">Tejashwini Pamayyagari</h4>
+            <p class="text-sm text-gray-500">Owner – Ashwineek Makeup Academy</p>
+          </div>
+        </div>
+        <div class="flex mb-3 text-yellow-400 text-lg">⭐⭐⭐⭐⭐</div>
+        <p class="text-gray-600 leading-relaxed mb-3">
+          “Working with Chandra felt like having a dedicated in-house marketing team. 
+          He not only delivered leads but also improved our online image with creative content and impactful ad visuals.”
+        </p>
+        <p class="text-sm italic text-gray-500">— Project: Social Media Campaigns</p>
+      </div>
+
+      <!-- Review 4: The Nest -->
+      <div class="bg-white rounded-2xl shadow-lg p-8 border border-gray-200 hover:shadow-xl transition-all lg:col-span-3 text-center">
+        <div class="flex justify-center mb-4">
+          <img src="https://cdn-icons-png.flaticon.com/512/847/847969.png" alt="Client 4" class="w-12 h-12 rounded-full mr-3">
+          <div class="text-left">
+            <h4 class="font-semibold text-darkText">The Nest Resorts Team</h4>
+            <p class="text-sm text-gray-500">Luxury Hospitality Brand</p>
+          </div>
+        </div>
+        <div class="flex justify-center mb-3 text-yellow-400 text-lg">⭐⭐⭐⭐⭐</div>
+        <p class="text-gray-600 leading-relaxed max-w-3xl mx-auto">
+          “From content planning to paid ad execution, Chandra handled our entire digital presence seamlessly. 
+          Our resort bookings went up by 3x within 45 days. His clarity, communication, and execution stood out.”
+        </p>
+        <p class="text-sm italic text-gray-500 mt-2">— Project: The Nest Resorts Marketing Strategy</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="py-20 bg-lightBg">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+    
+    <!-- Heading -->
+    <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4 font-heading">Let’s Connect</h2>
+    <p class="text-lg text-gray-600 max-w-3xl mx-auto mb-12">
+      Whether you’re looking to build your brand, launch a campaign, or discuss new ideas — I’d love to collaborate.  
+      Let’s make something impactful together.
+    </p>
+
+    <!-- Contact Cards -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
+      
+      <!-- WhatsApp / Phone -->
+      <div class="bg-white rounded-2xl shadow-md p-8 border border-gray-200 hover:shadow-xl transition-all">
+        <div class="flex flex-col items-center text-center">
+          <div class="bg-primary/10 p-4 rounded-full mb-4">
+            <svg class="w-8 h-8 text-primary" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M16.72 14.58c-.27-.13-1.63-.8-1.88-.9-.25-.1-.43-.13-.62.13-.18.27-.72.9-.88 1.08-.16.18-.33.2-.6.07-.27-.13-1.15-.42-2.18-1.34-.8-.71-1.34-1.58-1.5-1.85-.16-.27-.02-.42.12-.55.12-.12.27-.33.4-.5.13-.17.18-.3.27-.5.09-.2.04-.38-.02-.53-.07-.13-.62-1.49-.85-2.05-.22-.53-.45-.46-.62-.47h-.53c-.18 0-.47.07-.72.33s-.95.93-.95 2.27.98 2.64 1.12 2.82c.14.18 1.93 2.94 4.67 4.12.65.28 1.16.45 1.56.58.66.21 1.26.18 1.74.11.53-.08 1.63-.67 1.86-1.33.23-.66.23-1.22.16-1.33-.07-.11-.25-.18-.52-.31zM12.04 2C6.54 2 2 6.54 2 12.04c0 1.99.52 3.84 1.5 5.5L2 22l4.63-1.44A9.94 9.94 0 0012.04 22C17.54 22 22 17.46 22 12.04S17.54 2 12.04 2z"/>
+            </svg>
+          </div>
+          <h4 class="text-xl font-semibold text-darkText mb-2">WhatsApp / Call</h4>
+          <p class="text-gray-600 mb-3">Available for business discussions and project collaborations.</p>
+          <a href="https://wa.me/918008200488" target="_blank" 
+             class="inline-block text-primary hover:text-accent font-semibold">+91 80082 00488</a>
+        </div>
+      </div>
+
+      <!-- Email -->
+      <div class="bg-white rounded-2xl shadow-md p-8 border border-gray-200 hover:shadow-xl transition-all">
+        <div class="flex flex-col items-center text-center">
+          <div class="bg-primary/10 p-4 rounded-full mb-4">
+            <svg class="w-8 h-8 text-primary" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M20,4H4C2.89,4 2,4.89 2,6V18A2,2 0 0,0 4,20H20A2,2 0 0,0 22,18V6A2,2 0 0,0 20,4M20,8L12,13L4,8V6L12,11L20,6V8Z"/>
+            </svg>
+          </div>
+          <h4 class="text-xl font-semibold text-darkText mb-2">Email</h4>
+          <p class="text-gray-600 mb-3">Reach out for inquiries, collaborations, or project proposals.</p>
+          <a href="mailto:chandra@neeti.biz" class="inline-block text-primary hover:text-accent font-semibold">chandra@neeti.biz</a>
+        </div>
+      </div>
+
+      <!-- LinkedIn -->
+      <div class="bg-white rounded-2xl shadow-md p-8 border border-gray-200 hover:shadow-xl transition-all">
+        <div class="flex flex-col items-center text-center">
+          <div class="bg-primary/10 p-4 rounded-full mb-4">
+            <svg class="w-8 h-8 text-primary" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M8.5 17V10.5H6V17H8.5M7.25 9.28A1.28 1.28 0 0 0 8.53 8A1.28 1.28 0 0 0 7.25 6.72A1.28 1.28 0 0 0 5.97 8A1.28 1.28 0 0 0 7.25 9.28M18 17V13.5C18 11.84 17.5 10.5 15.47 10.5C14.44 10.5 13.73 11.09 13.47 11.68H13.43V10.5H11V17H13.5V13.84C13.5 12.95 13.67 12.1 14.73 12.1C15.77 12.1 15.77 13.11 15.77 13.9V17H18Z"/>
+            </svg>
+          </div>
+          <h4 class="text-xl font-semibold text-darkText mb-2">LinkedIn</h4>
+          <p class="text-gray-600 mb-3">Let’s connect professionally and explore future opportunities.</p>
+          <a href="https://www.linkedin.com/in/chandrakumar0322/" target="_blank" 
+             class="inline-block text-primary hover:text-accent font-semibold">chandrakumar</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- CTA -->
+    <div class="mt-12">
+      <h3 class="text-2xl font-semibold text-darkText mb-4">Ready to Start Your Next Project?</h3>
+      <p class="text-gray-600 max-w-2xl mx-auto mb-8">
+        Let’s discuss your goals and design a result-driven digital strategy that helps your brand grow smarter and faster.
+      </p>
+      <a href="https://wa.me/918008200488" target="_blank"
+         class="inline-flex items-center gap-3 px-8 py-4 rounded-2xl bg-primary text-white font-semibold hover:bg-accent transition-all text-lg shadow-md">
+        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+          <path d="M16.72 14.58c-.27-.13-1.63-.8-1.88-.9-.25-.1-.43-.13-.62.13-.18.27-.72.9-.88 1.08-.16.18-.33.2-.6.07-.27-.13-1.15-.42-2.18-1.34-.8-.71-1.34-1.58-1.5-1.85-.16-.27-.02-.42.12-.55.12-.12.27-.33.4-.5.13-.17.18-.3.27-.5.09-.2.04-.38-.02-.53-.07-.13-.62-1.49-.85-2.05-.22-.53-.45-.46-.62-.47h-.53c-.18 0-.47.07-.72.33s-.95.93-.95 2.27.98 2.64 1.12 2.82c.14.18 1.93 2.94 4.67 4.12.65.28 1.16.45 1.56.58.66.21 1.26.18 1.74.11.53-.08 1.63-.67 1.86-1.33.23-.66.23-1.22.16-1.33-.07-.11-.25-.18-.52-.31zM12.04 2C6.54 2 2 6.54 2 12.04c0 1.99.52 3.84 1.5 5.5L2 22l4.63-1.44A9.94 9.94 0 0012.04 22C17.54 22 22 17.46 22 12.04S17.54 2 12.04 2z"/>
+        </svg>
+        Chat With Me on WhatsApp
+      </a>
+    </div>
+  </div>
+</section>
+
+
+    <!-- Footer -->
+    <footer class="bg-primary text-white py-8 mt-10">
+        <div class="max-w-6xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center">
+            <p>&copy; 2023 Chandra Kumar Portfolio. All rights reserved.</p>
+            
+        </div>
+    </footer>
+
+</body>
+</html>
